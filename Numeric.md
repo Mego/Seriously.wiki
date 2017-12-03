@@ -1,4 +1,6 @@
-This is a list of `commands that accept numerics as input` in the order that they appear in the code page. This structure is subject to change
+This is a list of `commands that accept numerics as input` in the order that they appear in the code page. This structure is subject to change.
+
+Vectorized numeric commands (commands that also work on lists of numerics) appear on the forthcoming [[List]] page. Actual numbers appears on the [[Literals]] page.
 
 a and b are any two numeric inputs. z is a complex number. [a] is a list.
 
