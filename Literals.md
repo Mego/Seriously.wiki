@@ -1,5 +1,7 @@
 This is a list of the literals that you can use in Actually in the order that they appear in the code page. This structure is subject to change.
 
+Symbol|Description
+------|-----------
 `0`|The literal 0.
 `1`|The literal 1.
 `2`|The literal 2.
